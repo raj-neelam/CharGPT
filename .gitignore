@@ -6,3 +6,7 @@ best_model/*
 
 
 !best_model/README.md
+!best_model/*.vocab.json
+!best_model/CharGPT_sherlock*
+
+__pycache__/

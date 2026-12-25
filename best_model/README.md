@@ -30,3 +30,15 @@ A file named **`CharGPT_128-1C384E4L4H`** corresponds to a model with:
 - Embedding Dimension: 384
 - Layers: 4
 - Heads: 4
+
+## Letter Tables
+
+A character model is only useful together with its list of letters. The notebook builds that list with `set()`, whose order changes every time Python starts, so the numbers in a saved model mean nothing without it. Each model here now has a `.vocab.json` file beside it, and `fast/generate.py` reads it:
+
+```bash
+python fast/generate.py --weights best_model/CharGPT_256-128C128E6L8H_ep-10.pth
+```
+
+The tables of the two original models had not been saved. They were worked out again from the letter patterns the models produce, so a few rare characters may be swapped.
+
+`CharGPT_sherlock_256-128C128E4L8H.pth` is the model on the web page, trained with `fast/train.py`.
